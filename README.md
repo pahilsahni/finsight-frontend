@@ -71,7 +71,7 @@ npm run build
 ```
 
 ---
-
+Frontend deployment using Vercel.
 ## Deployment on Vercel
 
 1. Push this frontend repository to GitHub (`finsight-frontend`).
